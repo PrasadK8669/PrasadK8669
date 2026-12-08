@@ -56,7 +56,30 @@ I'm a final-year Information Technology engineering student focused on **Java Fu
 
 ## 🚀 Featured Projects
 
-### 🍇 GrapeCare AI — Explainable Grape Leaf Disease Detection
+
+### 🛒 ShopEasy — Microservices E-commerce Application
+
+**Java | Spring Boot | Spring Security | Hibernate/JPA | MySQL | JWT | Angular**
+
+A full-stack e-commerce application built using Angular and three independent Spring Boot microservices: Authentication, Product and Order.
+
+**Key Features:**
+- 🏗️ Designed a microservices architecture with separate MySQL databases and least-privilege database accounts.
+- 🔐 Implemented JWT authentication, BCrypt password hashing and role-based access control (USER/ADMIN).
+- 📧 Added email OTP verification, password reset and an additional email verification step for admin login.
+- 🛡️ Implemented login lockout, rate limiting and secure order ownership validation.
+- 📦 Prevented product overselling using atomic conditional stock updates and compensating rollbacks.
+- ⚡ Tested concurrency with 10 simultaneous orders for the last available unit: 1 accepted and 9 rejected.
+- 🔍 Developed REST APIs with DTOs, global exception handling, search, filters and pagination.
+- 🖥️ Built an Angular frontend using reactive forms, HTTP interceptors and route guards.
+
+**Testing & Validation:**
+- 10 concurrent order tests for inventory consistency.
+- 14 scripted security checks covering HTTP 400, 401, 403 and 404 responses.
+
+**Tech Stack:** Java, Spring Boot, Spring Security, Spring Data JPA, Hibernate, MySQL, JWT, Angular, REST APIs, Maven.
+
+### 🍇 VineGuard AI — Explainable Grape Leaf Disease Detection
 A final-year project concept using deep learning to classify grape leaf diseases and provide visual explanations.
 - MobileNetV2 for image classification
 - Grad-CAM and LIME for model explanations
@@ -69,20 +92,11 @@ A Java web application for managing online tests and student assessments.
 - Test management and automatic evaluation
 - Java, JSP, Servlets, JDBC and SQL
 
-### 🔐 PhishGuard — Phishing URL Detection
-A machine-learning project for identifying potentially malicious URLs.
-- TF-IDF feature extraction
-- Machine-learning classification
-- Focus on suspicious URL detection
-
 ### 💰 Personal Expense Tracker
 A full-stack expense tracking application.
 - React frontend
 - Node.js and Express backend
 - MongoDB data storage
-
-### 🛒 ShopEasy — Order Management
-Add the exact repository description, technologies, screenshots and live/demo link here after confirming the current implementation.
 
 ---
 
