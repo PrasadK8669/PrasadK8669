@@ -79,12 +79,29 @@ A full-stack e-commerce application built using Angular and three independent Sp
 
 **Tech Stack:** Java, Spring Boot, Spring Security, Spring Data JPA, Hibernate, MySQL, JWT, Angular, REST APIs, Maven.
 
-### 🍇 VineGuard AI — Explainable Grape Leaf Disease Detection
-A final-year project concept using deep learning to classify grape leaf diseases and provide visual explanations.
-- MobileNetV2 for image classification
-- Grad-CAM and LIME for model explanations
-- Flutter mobile application
-- Designed for offline use in vineyard settings
+
+### 🍇 VineGuard — Explainable AI Based Grape Leaf Disease Detection
+
+**Final Year Engineering Project | Team Innovexa**
+
+An AI-powered grape leaf disease detection system that combines deep learning with Explainable AI to classify grape diseases and make model predictions more interpretable.
+
+**Key Features:**
+- 🧠 MobileNetV2-based grape leaf disease classification.
+- 🔍 Grad-CAM for visualizing important image regions.
+- 📊 LIME and SHAP for model explainability.
+- 📱 Flutter-based mobile application.
+- 🌿 Offline operation using a local Raspberry Pi Wi-Fi network.
+- 🛡️ Leakage-controlled evaluation to assess model reliability.
+
+**Technologies:** Flutter, Python, TensorFlow Lite, MobileNetV2, FastAPI, Grad-CAM, LIME, SHAP.
+
+**My Contribution:**
+- Contributed to the Flutter UI development.
+- Implemented UI changes through the `ui-design` branch.
+- Collaborated with the team on final-year project development.
+
+🔗 **Repository:** [VineGuard – GitHub](https://github.com/lokhandesaurabh09/final_yr_project)
 
 ### 📝 Online Examination Management System
 A Java web application for managing online tests and student assessments.
