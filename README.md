@@ -111,22 +111,28 @@ A full-stack expense tracking application.
 
 ---
 
-## 📈 GitHub Overview
 
+---
 
 ## 📊 GitHub Overview
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=PrasadK8669&show_icons=true&theme=chartreuse-dark&hide_border=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrasadK8669&layout=compact&theme=chartreuse-dark&hide_border=true" />
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PrasadK8669&theme=github_dark" alt="GitHub Profile Details"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=PrasadK8669&theme=dark&hide_border=true&ring=39D98A&fire=39D98A&currStreakLabel=39D98A" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PrasadK8669&theme=github_dark" alt="Languages by repository"/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PrasadK8669&theme=github_dark" alt="GitHub Statistics"/>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=PrasadK8669&theme=dark&hide_border=true&ring=39D98A&fire=39D98A&currStreakLabel=39D98A" alt="GitHub Streak"/>
 
 </div>
+
+---
 
 ---
 
