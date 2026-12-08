@@ -113,12 +113,18 @@ A full-stack expense tracking application.
 
 ## 📈 GitHub Overview
 
+
+## 📊 GitHub Overview
+
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=PrasadK8669&show_icons=true&hide_border=true&bg_color=0B120E&title_color=39D98A&icon_color=39D98A&text_color=E5F2E9&rank_icon=github" alt="GitHub statistics">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrasadK8669&layout=compact&hide_border=true&bg_color=0B120E&title_color=39D98A&text_color=E5F2E9" alt="Most used languages">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=PrasadK8669&show_icons=true&theme=chartreuse-dark&hide_border=true" />
 
-<img src="https://streak-stats.demolab.com?user=PrasadK8669&hide_border=true&background=0B120E&ring=39D98A&fire=39D98A&currStreakLabel=39D98A&sideLabels=E5F2E9&currStreakNum=E5F2E9&sideNums=E5F2E9&dates=9BAFA2" alt="GitHub contribution streak">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrasadK8669&layout=compact&theme=chartreuse-dark&hide_border=true" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=PrasadK8669&theme=dark&hide_border=true&ring=39D98A&fire=39D98A&currStreakLabel=39D98A" />
 
 </div>
 
