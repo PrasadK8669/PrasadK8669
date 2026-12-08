@@ -6,8 +6,8 @@
 
 <p>
   <a href="https://github.com/PrasadK8669"><img src="https://img.shields.io/badge/GitHub-PrasadK8669-101712?style=for-the-badge&logo=github&logoColor=39D98A"></a>
-  <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-Connect-101712?style=for-the-badge&logo=linkedin&logoColor=39D98A"></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Contact-101712?style=for-the-badge&logo=gmail&logoColor=39D98A"></a>
+  <a href="https://www.linkedin.com/in/prasadkuyate"><img src="https://img.shields.io/badge/LinkedIn-Connect-101712?style=for-the-badge&logo=linkedin&logoColor=39D98A"></a>
+  <a href="mailto:prasadkuyate123@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-101712?style=for-the-badge&logo=gmail&logoColor=39D98A"></a>
 </p>
 
 </div>
